@@ -53,8 +53,10 @@ header {
 .brand:hover { text-decoration: none; }
 .logo {
   width: 36px; height: 36px; border-radius: 10px;
-  background: linear-gradient(135deg, var(--accent), var(--accent2));
-  display: grid; place-items: center; font-weight: 800; color: #0b1220; font-size: 0.95rem;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  background: #c8e6d2;
 }
 .nav-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; align-items: center; }
 .nav-links a { color: var(--muted); font-size: 0.95rem; }
