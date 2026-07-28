@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Leo Health — private, local-first health logging for blood pressure, blood sugar, and personal medical notes. Data stays on your device." />
+  <meta name="description" content="Leo Health — your personal health logbook for doctor visits. Blood pressure, blood sugar, and medical notes organized on your phone so you and your clinician can review a clear record. Private by design. English &amp; Sinhala." />
   <meta name="theme-color" content="#0f1419" />
-  <title>Leo Health — Private health logging on your device</title>
+  <title>Leo Health — Health logbook for doctor visits | සෞඛ්‍ය ලොග්පොත</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="canonical" href="https://socalwearart-collab.github.io/leo-health/" />
 </head>
@@ -17,119 +17,179 @@
         <span>Leo Health</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="hide-sm" href="#features">Features</a>
-        <a class="hide-sm" href="#privacy">Privacy</a>
-        <a class="hide-sm" href="#disclaimer">Disclaimer</a>
-        <a href="#support">Support</a>
-        <a href="https://socalwearart-collab.github.io/leo-health-privacy/">Privacy Policy</a>
+        <a class="hide-sm" href="#why" data-i18n="nav_why">Why Leo</a>
+        <a class="hide-sm" href="#features" data-i18n="nav_features">Features</a>
+        <a class="hide-sm" href="#privacy" data-i18n="nav_privacy">Privacy</a>
+        <a href="#support" data-i18n="nav_support">Support</a>
+        <a id="nav-policy" href="https://socalwearart-collab.github.io/leo-health-privacy/" data-i18n="nav_policy">Privacy Policy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="si" aria-pressed="false">සිංහල</button>
+        </div>
       </nav>
     </div>
   </header>
 
   <main>
+    <!-- HERO -->
     <div class="hero">
       <div class="wrap">
-        <span class="badge">Local-first · On your phone</span>
-        <h1>Your health notes.<br />Private by design.</h1>
-        <p class="lead">
-          Leo Health helps you keep blood pressure, blood sugar, and freeform medical logs in one calm place —
-          ready for a doctor visit, without putting your health story in the cloud.
+        <span class="badge" data-i18n="hero_badge">Local-first · On your phone · For clinic visits</span>
+        <h1 data-i18n="hero_title">Your health story,<br />ready for the doctor.</h1>
+        <p class="lead" data-i18n="hero_lead">
+          Leo Health is a personal health logbook. Between visits you record blood pressure, blood sugar,
+          prescriptions, lab papers, and notes. When you sit with your clinician, everything is already
+          organized on your phone—so you can show a clean, complete picture instead of relying on memory
+          or scattered papers.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#features">What it does</a>
-          <a class="btn btn-ghost" href="https://socalwearart-collab.github.io/leo-health-privacy/">Privacy Policy</a>
+          <a class="btn btn-primary" href="#why" data-i18n="hero_cta_why">Why this app</a>
+          <a class="btn btn-ghost" href="#features" data-i18n="hero_cta_features">See features</a>
+          <a class="btn btn-ghost" id="hero-policy" href="https://socalwearart-collab.github.io/leo-health-privacy/" data-i18n="hero_cta_policy">Privacy Policy</a>
         </div>
       </div>
     </div>
 
-    <section id="features">
+    <!-- WHY / NEED -->
+    <section id="why">
       <div class="wrap">
-        <h2>Built for real visits, not social feeds</h2>
-        <p class="sub">Structured vitals plus flexible notes — so you can show a clear record when it matters.</p>
-        <div class="grid">
+        <h2 data-i18n="why_title">Built for the patient in the consultation room</h2>
+        <p class="sub" data-i18n="why_sub">
+          Clinics move fast. What helps most is not another social feed—it is a calm, ordered record of
+          <em>your</em> health that you can open and share visually with the doctor.
+        </p>
+        <div class="grid why-grid">
           <article class="card">
-            <div class="icon" aria-hidden="true">📈</div>
-            <h3>Blood pressure tracker</h3>
-            <p>Log systolic, diastolic, and pulse. Review history by day and keep multiple trackers if you need them (for example family members).</p>
+            <div class="icon" aria-hidden="true">🩺</div>
+            <h3 data-i18n="why1_title">At the doctor’s desk</h3>
+            <p data-i18n="why1_body">
+              Open Leo Health during the visit. Walk through blood pressure trends, sugar readings,
+              medication notes, and attached lab pages in one place—so the conversation starts from facts,
+              not guesswork.
+            </p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true">🩸</div>
-            <h3>Blood sugar tracker</h3>
-            <p>Record readings with context such as fasting or post-meal style entries, and attach lab documents when useful.</p>
+            <div class="icon" aria-hidden="true">📒</div>
+            <h3 data-i18n="why2_title">A true logbook, not a chat clutter</h3>
+            <p data-i18n="why2_body">
+              Entries are structured for review: vitals with history, plus freeform logs for prescriptions,
+              food, weight, or anything your clinician asked you to track—text, photos, PDFs, and voice.
+            </p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true">📝</div>
-            <h3>Log-style health chats</h3>
-            <p>Freeform logs for prescriptions, food, weight, or custom topics — text, photos, PDFs, and voice notes.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">👤</div>
-            <h3>Health Profile</h3>
-            <p>Optional-on-device profile details (name, date of birth, and related fields) so your app knows who the logs are about — stored only on the device.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">🔒</div>
-            <h3>App Lock</h3>
-            <p>Optional cold-start lock using your phone’s existing unlock method (fingerprint, face, pattern, or device PIN) — no separate Leo PIN to memorize.</p>
-          </article>
-          <article class="card">
-            <div class="icon" aria-hidden="true">🌙</div>
-            <h3>Light &amp; dark theme</h3>
-            <p>Choose light or dark appearance in Settings. Your preference stays on the device.</p>
+            <div class="icon" aria-hidden="true">✨</div>
+            <h3 data-i18n="why3_title">Clean for both of you</h3>
+            <p data-i18n="why3_body">
+              You stay prepared between appointments. Your doctor sees organized data on your screen—
+              clearer timelines, fewer lost papers, less “I think it was high last week.”
+            </p>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section id="privacy">
-      <div class="wrap">
-        <h2>Privacy first</h2>
-        <p class="sub">Leo Health is designed so sensitive health content is not uploaded to a Leo Health cloud account in the current product.</p>
-        <div class="grid">
-          <article class="card">
-            <h3>On your device</h3>
-            <p>Health logs, attachments, and profile details are stored locally on the phone using on-device storage.</p>
-          </article>
-          <article class="card">
-            <h3>No Leo account required</h3>
-            <p>There is no sign-up / password with Leo Health for cloud health records in the current version.</p>
-          </article>
-          <article class="card">
-            <h3>You control deletion</h3>
-            <p>Delete entries in the app, or uninstall Leo Health to remove the app’s local data from that device (normal Android behavior).</p>
-          </article>
-        </div>
-        <p style="margin-top:1.25rem">
-          Full details:
-          <a href="https://socalwearart-collab.github.io/leo-health-privacy/">Privacy Policy</a>
+        <p class="need-line" data-i18n="why_need">
+          <strong>The need:</strong> patients often arrive with pieces of information in many places.
+          Leo Health brings that into one private logbook so a consultation can focus on care—not hunting for numbers.
         </p>
       </div>
     </section>
 
+    <!-- FEATURES -->
+    <section id="features">
+      <div class="wrap">
+        <h2 data-i18n="feat_title">What you can log</h2>
+        <p class="sub" data-i18n="feat_sub">
+          Structured vitals plus flexible notes—so at the appointment you present a clear record, not a messy folder.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">📈</div>
+            <h3 data-i18n="feat1_title">Blood pressure tracker</h3>
+            <p data-i18n="feat1_body">Log systolic, diastolic, and pulse. Review history by day. Keep separate trackers when you need them (for example family members).</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">🩸</div>
+            <h3 data-i18n="feat2_title">Blood sugar tracker</h3>
+            <p data-i18n="feat2_body">Record readings with context such as fasting or post-meal style entries, and attach lab documents when useful.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">📝</div>
+            <h3 data-i18n="feat3_title">Health log entries</h3>
+            <p data-i18n="feat3_body">Freeform logs for prescriptions, food, weight, or custom topics—text, photos, PDFs, and voice notes, ready to show in clinic.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">👤</div>
+            <h3 data-i18n="feat4_title">Health Profile</h3>
+            <p data-i18n="feat4_body">On-device profile details (name, date of birth, and related fields) so logs stay clearly about you—stored only on the device.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">🔒</div>
+            <h3 data-i18n="feat5_title">App Lock</h3>
+            <p data-i18n="feat5_body">Optional lock when opening the app, using your phone’s fingerprint, face, pattern, or PIN—no separate Leo PIN to remember.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">🌙</div>
+            <h3 data-i18n="feat6_title">Light &amp; dark theme</h3>
+            <p data-i18n="feat6_body">Choose light or dark in Settings. Your preference stays on the device.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section id="privacy">
+      <div class="wrap">
+        <h2 data-i18n="priv_title">Privacy first</h2>
+        <p class="sub" data-i18n="priv_sub">
+          Your logbook is for you and the clinicians you choose to show it to. In the current product, sensitive health content is not uploaded to a Leo Health cloud account.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h3 data-i18n="priv1_title">On your device</h3>
+            <p data-i18n="priv1_body">Health logs, attachments, and profile details are stored locally on the phone.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="priv2_title">No Leo account required</h3>
+            <p data-i18n="priv2_body">There is no sign-up / password with Leo Health for cloud health records in the current version.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="priv3_title">You control deletion</h3>
+            <p data-i18n="priv3_body">Delete entries in the app, or uninstall Leo Health to remove the app’s local data from that device (normal Android behavior).</p>
+          </article>
+        </div>
+        <p style="margin-top:1.25rem">
+          <span data-i18n="priv_full">Full details:</span>
+          <a id="privacy-link" href="https://socalwearart-collab.github.io/leo-health-privacy/">Privacy Policy</a>
+          ·
+          <a id="privacy-link-si" href="https://socalwearart-collab.github.io/leo-health-privacy/?lang=si">සිංහල</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- DISCLAIMER -->
     <section id="disclaimer">
       <div class="wrap">
-        <h2>Important medical notice</h2>
+        <h2 data-i18n="disc_title">Important medical notice</h2>
         <div class="note">
-          <p style="margin:0">
+          <p style="margin:0" data-i18n="disc_body">
             <strong>Leo Health is not a medical device</strong> and is
             <strong>not intended to diagnose, treat, cure, or prevent any disease</strong>.
-            Use it for personal documentation (for example notes you may bring to a clinician).
+            Use it as a personal logbook you may bring to a clinician.
             Always seek professional medical advice for health decisions.
           </p>
         </div>
       </div>
     </section>
 
+    <!-- SUPPORT -->
     <section id="support">
       <div class="wrap">
-        <h2>Support &amp; contact</h2>
-        <p class="sub">Questions about the app or privacy? Reach out anytime.</p>
+        <h2 data-i18n="sup_title">Support &amp; contact</h2>
+        <p class="sub" data-i18n="sup_sub">Questions about the app or privacy? Reach out anytime.</p>
         <div class="card" style="max-width:28rem">
-          <h3>Email</h3>
+          <h3 data-i18n="sup_email_label">Email</h3>
           <p><a href="mailto:socalwearart@gmail.com">socalwearart@gmail.com</a></p>
           <ul class="clean">
-            <li><a href="https://socalwearart-collab.github.io/leo-health-privacy/">Privacy Policy</a></li>
-            <li><a href="mailto:socalwearart@gmail.com?subject=Leo%20Health%20support">Request support by email</a></li>
+            <li><a id="sup-policy" href="https://socalwearart-collab.github.io/leo-health-privacy/" data-i18n="sup_policy">Privacy Policy</a></li>
+            <li><a href="mailto:socalwearart@gmail.com?subject=Leo%20Health%20support" data-i18n="sup_request">Request support by email</a></li>
           </ul>
         </div>
       </div>
@@ -140,16 +200,184 @@
     <div class="wrap row">
       <div>
         <strong style="color:var(--text)">Leo Health</strong><br />
-        Private health logging · On-device by design<br />
+        <span data-i18n="foot_tag">Personal health logbook · Private · On-device</span><br />
         © 2026 SoCal Wear Art / Leo Health
       </div>
       <div class="footer-links">
-        <a href="./">Home</a>
-        <a href="#features">Features</a>
-        <a href="https://socalwearart-collab.github.io/leo-health-privacy/">Privacy Policy</a>
-        <a href="mailto:socalwearart@gmail.com">Contact</a>
+        <a href="./" data-i18n="foot_home">Home</a>
+        <a href="#why" data-i18n="foot_why">Why Leo</a>
+        <a href="#features" data-i18n="foot_features">Features</a>
+        <a id="foot-policy" href="https://socalwearart-collab.github.io/leo-health-privacy/" data-i18n="foot_policy">Privacy Policy</a>
+        <a href="mailto:socalwearart@gmail.com" data-i18n="foot_contact">Contact</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var POLICY = 'https://socalwearart-collab.github.io/leo-health-privacy/';
+      var POLICY_SI = POLICY + '?lang=si';
+
+      var t = {
+        en: {
+          nav_why: 'Why Leo',
+          nav_features: 'Features',
+          nav_privacy: 'Privacy',
+          nav_support: 'Support',
+          nav_policy: 'Privacy Policy',
+          hero_badge: 'Local-first · On your phone · For clinic visits',
+          hero_title: 'Your health story,<br />ready for the doctor.',
+          hero_lead: 'Leo Health is a personal health logbook. Between visits you record blood pressure, blood sugar, prescriptions, lab papers, and notes. When you sit with your clinician, everything is already organized on your phone—so you can show a clean, complete picture instead of relying on memory or scattered papers.',
+          hero_cta_why: 'Why this app',
+          hero_cta_features: 'See features',
+          hero_cta_policy: 'Privacy Policy',
+          why_title: 'Built for the patient in the consultation room',
+          why_sub: 'Clinics move fast. What helps most is not another social feed—it is a calm, ordered record of <em>your</em> health that you can open and share visually with the doctor.',
+          why1_title: 'At the doctor’s desk',
+          why1_body: 'Open Leo Health during the visit. Walk through blood pressure trends, sugar readings, medication notes, and attached lab pages in one place—so the conversation starts from facts, not guesswork.',
+          why2_title: 'A true logbook, not a chat clutter',
+          why2_body: 'Entries are structured for review: vitals with history, plus freeform logs for prescriptions, food, weight, or anything your clinician asked you to track—text, photos, PDFs, and voice.',
+          why3_title: 'Clean for both of you',
+          why3_body: 'You stay prepared between appointments. Your doctor sees organized data on your screen—clearer timelines, fewer lost papers, less “I think it was high last week.”',
+          why_need: '<strong>The need:</strong> patients often arrive with pieces of information in many places. Leo Health brings that into one private logbook so a consultation can focus on care—not hunting for numbers.',
+          feat_title: 'What you can log',
+          feat_sub: 'Structured vitals plus flexible notes—so at the appointment you present a clear record, not a messy folder.',
+          feat1_title: 'Blood pressure tracker',
+          feat1_body: 'Log systolic, diastolic, and pulse. Review history by day. Keep separate trackers when you need them (for example family members).',
+          feat2_title: 'Blood sugar tracker',
+          feat2_body: 'Record readings with context such as fasting or post-meal style entries, and attach lab documents when useful.',
+          feat3_title: 'Health log entries',
+          feat3_body: 'Freeform logs for prescriptions, food, weight, or custom topics—text, photos, PDFs, and voice notes, ready to show in clinic.',
+          feat4_title: 'Health Profile',
+          feat4_body: 'On-device profile details (name, date of birth, and related fields) so logs stay clearly about you—stored only on the device.',
+          feat5_title: 'App Lock',
+          feat5_body: 'Optional lock when opening the app, using your phone’s fingerprint, face, pattern, or PIN—no separate Leo PIN to remember.',
+          feat6_title: 'Light & dark theme',
+          feat6_body: 'Choose light or dark in Settings. Your preference stays on the device.',
+          priv_title: 'Privacy first',
+          priv_sub: 'Your logbook is for you and the clinicians you choose to show it to. In the current product, sensitive health content is not uploaded to a Leo Health cloud account.',
+          priv1_title: 'On your device',
+          priv1_body: 'Health logs, attachments, and profile details are stored locally on the phone.',
+          priv2_title: 'No Leo account required',
+          priv2_body: 'There is no sign-up / password with Leo Health for cloud health records in the current version.',
+          priv3_title: 'You control deletion',
+          priv3_body: 'Delete entries in the app, or uninstall Leo Health to remove the app’s local data from that device (normal Android behavior).',
+          priv_full: 'Full details:',
+          disc_title: 'Important medical notice',
+          disc_body: '<strong>Leo Health is not a medical device</strong> and is <strong>not intended to diagnose, treat, cure, or prevent any disease</strong>. Use it as a personal logbook you may bring to a clinician. Always seek professional medical advice for health decisions.',
+          sup_title: 'Support & contact',
+          sup_sub: 'Questions about the app or privacy? Reach out anytime.',
+          sup_email_label: 'Email',
+          sup_policy: 'Privacy Policy',
+          sup_request: 'Request support by email',
+          foot_tag: 'Personal health logbook · Private · On-device',
+          foot_home: 'Home',
+          foot_why: 'Why Leo',
+          foot_features: 'Features',
+          foot_policy: 'Privacy Policy',
+          foot_contact: 'Contact'
+        },
+        si: {
+          nav_why: 'ඇයි Leo',
+          nav_features: 'විශේෂාංග',
+          nav_privacy: 'රහස්‍යතාව',
+          nav_support: 'සහාය',
+          nav_policy: 'රහස්‍යතා ප්‍රතිපත්තිය',
+          hero_badge: 'උපාංගය තුළම · පුද්ගලික · වෛද්‍ය හමුව සඳහා',
+          hero_title: 'ඔබේ සෞඛ්‍ය කතාව,<br />වෛද්‍යවරයා ඉදිරියේ සූදානම්.',
+          hero_lead: 'Leo Health යනු පුද්ගලික සෞඛ්‍ය ලොග්පොතකි. හමුවීම් අතරතුර ඔබ රුධිර පීඩනය, රුධිර සීනි, ඖෂධ සටහන්, රසායනාගාර වාර්තා සහ සටහන් තබා ගනී. වෛද්‍යවරයා හමුවේ වාඩි වූ විට, සියල්ල දැනටමත් ඔබේ දුරකථනයේ පිළිවෙලට ඇත—මතකයට හෝ විසිරුණු කඩදාසිවලට වඩා, පැහැදිලි සම්පූර්ණ රූපයක් පෙන්වීමට.',
+          hero_cta_why: 'මෙම යෙදුම ඇයි',
+          hero_cta_features: 'විශේෂාංග බලන්න',
+          hero_cta_policy: 'රහස්‍යතා ප්‍රතිපත්තිය',
+          why_title: 'වෛද්‍ය කාමරයේ රෝගියා වෙනුවෙන් නිර්මාණය කළ එකකි',
+          why_sub: 'සායන ඉක්මනින් ගමන් කරයි. අවශ්‍ය වන්නේ තවත් සමාජ ජාලයක් නොවේ—ඔබේ සෞඛ්‍යය පිළිබඳ <em>පිළිවෙලට තබා ගත්</em> සටහන් පොතක් විවෘත කර වෛද්‍යවරයාට පැහැදිලිව පෙන්වීමයි.',
+          why1_title: 'වෛද්‍යවරයාගේ මේසය අසල',
+          why1_body: 'හමුවේදී Leo Health විවෘත කරන්න. රුධිර පීඩන ප්‍රවණතා, සීනි මිනුම්, ඖෂධ සටහන් සහ ඇමිණූ රසායනාගාර පිටු එකම තැනකින් පෙන්වන්න—සංවාදය අනුමානවලින් නොව කරුණුවලින් ආරම්භ වේ.',
+          why2_title: 'සැබෑ ලොග්පොතක්; කතාබස් අවුලක් නොවේ',
+          why2_body: 'සටහන් සමාලෝචනයට පහසුවෙන් සැකසේ: ඉතිහාසය සහිත මිනුම්, ඖෂධ, ආහාර, බර හෝ වෛද්‍යවරයා ඉල්ලූ ඕනෑම දෙයක්—පෙළ, ඡායාරූප, PDF සහ හඬ.',
+          why3_title: 'ඔබටත් වෛද්‍යවරයාටත් පැහැදිලි',
+          why3_body: 'හමුවීම් අතරතුර ඔබ සූදානම්ව සිටී. වෛද්‍යවරයාට තිරයේ පිළිවෙලට ඇති දත්ත පෙනේ—පැහැදිලි කාල රේඛා, අඩුවෙන් නැති වන කඩදාසි, “පසුගිය සතියේ ඉහළ වගේ” වැනි අවිනිශ්චිතකම් අඩුයි.',
+          why_need: '<strong>අවශ්‍යතාව:</strong> බොහෝ විට රෝගීන් තොරතුරු කොටස් බොහෝ තැන්වලින් ගෙන එයි. Leo Health ඒ සියල්ල එක පුද්ගලික ලොග්පොතකට ගෙන එයි—හමුවේ කාලය අංක සොයා යාමට නොව රැකවරණයට යොමු වේ.',
+          feat_title: 'ඔබට තබා ගත හැකි දේ',
+          feat_sub: 'සැකසූ මිනුම් සහ නම්‍ය සටහන්—හමුවේදී අවුල් ෆෝල්ඩරයක් නොව පැහැදිලි වාර්තාවක් පෙන්වීමට.',
+          feat1_title: 'රුධිර පීඩන ට්‍රැකර්',
+          feat1_body: 'සිස්ටොලික්, ඩයස්ටොලික් සහ ස්පන්දනය ලියා තබන්න. දින අනුව ඉතිහාසය බලන්න. අවශ්‍ය නම් වෙනම ට්‍රැකර් (උදා: පවුලේ සාමාජිකයන්) තබා ගන්න.',
+          feat2_title: 'රුධිර සීනි ට්‍රැකර්',
+          feat2_body: 'උපවාස හෝ ආහාරයෙන් පසු වැනි සන්දර්භය සමඟ මිනුම් ලියන්න; ප්‍රයෝජනවත් විට රසායනාගාර ලේඛන ඇමිණන්න.',
+          feat3_title: 'සෞඛ්‍ය ලොග් සටහන්',
+          feat3_body: 'ඖෂධ, ආහාර, බර හෝ අභිරුචි මාතෘකා—පෙළ, ඡායාරූප, PDF සහ හඬ සටහන්; සායනයේදී පෙන්වීමට සූදානම්.',
+          feat4_title: 'සෞඛ්‍ය පැතිකඩ',
+          feat4_body: 'නම, උපන් දිනය සහ අදාළ ක්ෂේත්‍ර උපාංගය තුළම—සටහන් ඔබ ගැන බව පැහැදිලිව; වලාකුළට යවන්නේ නැත.',
+          feat5_title: 'යෙදුම් අගුල',
+          feat5_body: 'යෙදුම විවෘත කරන විට විකල්ප අගුල—දුරකථනයේ ඇඟිලි සලකුණ, මුහුණ, රටාව හෝ PIN; වෙනම Leo PIN අවශ්‍ය නැත.',
+          feat6_title: 'ආලෝක හා අඳුරු තේමා',
+          feat6_body: 'සැකසුම් තුළ ආලෝක හෝ අඳුරු තෝරන්න. මනාපය උපාංගයේම පවතී.',
+          priv_title: 'රහස්‍යතාව මුලින්ම',
+          priv_sub: 'ඔබේ ලොග්පොත ඔබටත්, ඔබ පෙන්වීමට තෝරන වෛද්‍යවරුන්ටත් සඳහාය. වර්තමාන නිෂ්පාදනයේදී සංවේදී සෞඛ්‍ය අන්තර්ගතය Leo Health වලාකුළු ගිණුමකට උඩුගත නොවේ.',
+          priv1_title: 'ඔබේ උපාංගයේ',
+          priv1_body: 'සෞඛ්‍ය ලොග්, ඇමුණුම් සහ පැතිකඩ විස්තර දුරකථනය තුළම ගබඩා වේ.',
+          priv2_title: 'Leo ගිණුමක් අවශ්‍ය නැත',
+          priv2_body: 'වර්තමාන අනුවාදයේ වලාකුළු සෞඛ්‍ය වාර්තා සඳහා Leo Health සමඟ ලියාපදිංචිය / මුරපදයක් නැත.',
+          priv3_title: 'මකා දැමීම ඔබේ අතේ',
+          priv3_body: 'යෙදුම තුළ සටහන් මකන්න, නැතහොත් Leo Health ඉවත් කර එම උපාංගයේ දේශීය දත්ත ඉවත් කරන්න (සාමාන්‍ය Android හැසිරීම).',
+          priv_full: 'සම්පූර්ණ විස්තර:',
+          disc_title: 'වැදගත් වෛද්‍ය දැනුම්දීම',
+          disc_body: '<strong>Leo Health වෛද්‍ය උපකරණයක් නොවේ</strong>. ඕනෑම රෝගයක් <strong>හඳුනා ගැනීමට, ප්‍රතිකාර කිරීමට, සුව කිරීමට හෝ වැළැක්වීමට</strong> අදහස් නොකෙරේ. වෛද්‍යවරයා හමුවට ගෙන යන පුද්ගලික ලොග්පොතක් ලෙස භාවිතා කරන්න. සෞඛ්‍ය තීරණ සඳහා සැමවිටම වෘත්තීය වෛද්‍ය උපදෙස් ලබා ගන්න.',
+          sup_title: 'සහාය හා සම්බන්ධතාව',
+          sup_sub: 'යෙදුම හෝ රහස්‍යතාව පිළිබඳ ප්‍රශ්න තිබේ නම් ඕනෑම වේලාවක සම්බන්ධ වන්න.',
+          sup_email_label: 'විද්‍යුත් තැපෑල',
+          sup_policy: 'රහස්‍යතා ප්‍රතිපත්තිය',
+          sup_request: 'විද්‍යුත් තැපෑලෙන් සහාය ඉල්ලන්න',
+          foot_tag: 'පුද්ගලික සෞඛ්‍ය ලොග්පොත · පුද්ගලික · උපාංගය තුළම',
+          foot_home: 'මුල් පිටුව',
+          foot_why: 'ඇයි Leo',
+          foot_features: 'විශේෂාංග',
+          foot_policy: 'රහස්‍යතා ප්‍රතිපත්තිය',
+          foot_contact: 'සම්බන්ධ වන්න'
+        }
+      };
+
+      function setLang(lang) {
+        var dict = t[lang] || t.en;
+        document.documentElement.lang = lang === 'si' ? 'si' : 'en';
+        document.documentElement.classList.toggle('lang-si', lang === 'si');
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (!dict[key]) return;
+          el.innerHTML = dict[key];
+        });
+
+        document.querySelectorAll('.lang-btn').forEach(function (b) {
+          var on = b.getAttribute('data-lang') === lang;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+
+        var policyUrl = lang === 'si' ? POLICY_SI : POLICY;
+        ['nav-policy', 'hero-policy', 'privacy-link', 'sup-policy', 'foot-policy'].forEach(function (id) {
+          var a = document.getElementById(id);
+          if (a) a.href = policyUrl;
+        });
+
+        try {
+          var url = new URL(window.location.href);
+          if (lang === 'en') url.searchParams.delete('lang');
+          else url.searchParams.set('lang', 'si');
+          window.history.replaceState({}, '', url);
+        } catch (e) {}
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-lang'));
+        });
+      });
+
+      var params = new URLSearchParams(window.location.search);
+      var initial = (params.get('lang') || '').toLowerCase() === 'si' ? 'si' : 'en';
+      setLang(initial);
+    })();
+  </script>
 </body>
 </html>

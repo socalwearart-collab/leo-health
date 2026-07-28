@@ -10,7 +10,7 @@
   --border: rgba(255,255,255,0.08);
   --radius: 14px;
   --max: 960px;
-  --font: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans Sinhala", "Iskoola Pota", sans-serif;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -20,6 +20,17 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
+}
+html.lang-si body {
+  line-height: 1.75;
+}
+html.lang-si .hero h1 {
+  line-height: 1.35;
+}
+html.lang-si .card p,
+html.lang-si .sub,
+html.lang-si .lead {
+  line-height: 1.8;
 }
 a { color: var(--accent2); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -48,6 +59,40 @@ header {
 .nav-links { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; align-items: center; }
 .nav-links a { color: var(--muted); font-size: 0.95rem; }
 .nav-links a:hover { color: var(--text); }
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-left: 0.25rem;
+}
+.lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+}
+.lang-btn:hover { color: var(--text); }
+.lang-btn.active {
+  background: rgba(61, 206, 168, 0.18);
+  color: var(--accent);
+}
+.need-line {
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--muted);
+  max-width: 44rem;
+}
+.need-line strong { color: var(--text); }
+.why-grid { margin-top: 0.25rem; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 0.7rem 1.15rem; border-radius: 999px; font-weight: 600;
